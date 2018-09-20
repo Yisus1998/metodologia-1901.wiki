@@ -1,4 +1,4 @@
-## Clases 
+Clases 
 Todos las clases inician con mayúsculas
 Una clase es una plantilla para generar objetos
 
