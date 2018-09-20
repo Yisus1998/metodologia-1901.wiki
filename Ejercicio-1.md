@@ -25,3 +25,5 @@ Una clase contiene :
 Desarrollar una aplicación que permita hacer una conversión de grados Centigrados a Grados Farenheit . 
 
 ## ℃ = (°F-32)/1.8
+
+## ℉ =℃ * 1.8000 + 32.00
