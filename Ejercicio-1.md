@@ -9,7 +9,14 @@
 ### Ademas de los atributos las clases tienen métodos:
 * Los cuales son acciones u ordenes que se les dan a los objetos de esas clases 
 
+### En Resumen
 
+Una clase contiene : 
+
+* > Atributos-Características
+* > Métodos- Acciones o Funcionalidades 
+
+### La orientación a objetos es una forma de programar en donde todo son objetos de ciertas clases interaccionando entre si para darle funcionalidad a un software.
 
 
 ***
